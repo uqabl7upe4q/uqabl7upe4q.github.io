@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>keke影视_在线影视观看平台_高清电影电视剧资源</title>
+<meta name="description" content="keke影视官方网站，专注高清影视在线观看，汇集热门电影、电视剧、纪录片与原创短片，提供流畅播放体验与精选片单，随时随地畅享精彩影像。">
+<meta name="keywords" content="keke影视,在线影视,高清电影,电视剧,纪录片,影视资源">
+<meta property="og:title" content="keke影视官方网站">
+<meta property="og:description" content="keke影视官方网站，汇聚高清电影、热门电视剧与纪录片，打造流畅稳定的在线影视观看体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1e40af;
+  --brand-light:#dbeafe;
+  --accent:#f59e0b;
+  --ink:#0f172a;
+  --ink-soft:#334155;
+  --muted:#64748b;
+  --bg:#f8fafc;
+  --bg-alt:#eef2ff;
+  --line:#e2e8f0;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,23,42,.08);
+  --shadow-hover:0 18px 44px rgba(37,99,235,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+
+/* ============ Header ============ */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo small{font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.5px}
+nav.main-nav{display:flex;align-items:center;gap:.3rem}
+nav.main-nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;font-weight:500;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  padding:.55rem 1.1rem;border-radius:10px;font-size:.9rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-soft);background:#fff}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hamburger{display:none;flex-direction:column;gap:5px;padding:.5rem;border-radius:8px}
+.hamburger span{width:24px;height:2.5px;background:var(--ink);border-radius:2px;transition:.25s}
+.hamburger.active span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 55%,#3b82f6 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(245,158,11,.35),transparent 42%),
+             radial-gradient(circle at 12% 88%,rgba(147,197,253,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  padding:4.2rem 1.2rem 4.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.hero h1{font-size:2.55rem;line-height:1.25;font-weight:800;margin-bottom:1rem;letter-spacing:.5px}
+.hero h1 em{color:#fcd34d;font-style:normal}
+.hero p.lead{font-size:1.05rem;color:#dbeafe;max-width:34rem;margin-bottom:1.7rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.9rem}
+.hero-tags span{
+  font-size:.8rem;padding:.32rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-cta .btn-primary{background:#f59e0b;color:#1f2937}
+.hero-cta .btn-primary:hover{background:#fbbf24}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-visual{position:relative}
+.poster-stack{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.poster-stack figure{
+  border-radius:14px;overflow:hidden;box-shadow:0 20px 40px rgba(2,6,23,.4);
+  transform:rotate(-2deg);transition:transform .35s;
+}
+.poster-stack figure:nth-child(2){transform:rotate(2deg) translateY(1.4rem)}
+.poster-stack figure:hover{transform:rotate(0) scale(1.03)}
+.poster-stack img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.hero-stats{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:2.4rem;padding:0 1.2rem 2.8rem;
+}
+.hero-stats div{color:#e0e7ff;font-size:.88rem}
+.hero-stats strong{display:block;font-size:1.7rem;color:#fff;font-weight:800;line-height:1.3}
+
+/* ============ Section base ============ */
+section{padding:3.6rem 0}
+.container{max-width:1200px;margin:0 auto;padding:0 1.2rem}
+.section-head{text-align:center;max-width:44rem;margin:0 auto 2.4rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);
+  padding:.25rem .9rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{font-size:1.9rem;font-weight:800;margin-bottom:.7rem;letter-spacing:.3px}
+.section-head p{color:var(--muted);font-size:.97rem}
+.alt-bg{background:var(--bg-alt)}
+
+/* ============ Feature cards ============ */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem 1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.feature-icon{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),#eff6ff);
+  font-size:1.5rem;margin-bottom:1rem;
+}
+.feature-card h3{font-size:1.12rem;margin-bottom:.5rem;font-weight:700}
+.feature-card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ============ Filter ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2rem;
+}
+.filter-bar button{
+  padding:.5rem 1.15rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar button.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(37,99,235,.3)}
+
+/* ============ Media cards ============ */
+.grid-media{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.media-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.media-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.media-card .thumb{position:relative;overflow:hidden}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.media-card:hover img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;font-size:.72rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:8px;background:rgba(15,23,42,.75);color:#fff;
+  backdrop-filter:blur(4px);
+}
+.badge.hot{background:rgba(245,158,11,.92);color:#1f2937}
+.media-body{padding:1rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.media-body h3{font-size:1rem;font-weight:700;line-height:1.4}
+.media-body p{font-size:.85rem;color:var(--muted);flex:1}
+.media-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--muted);margin-top:.2rem}
+.actions{display:flex;gap:.5rem;margin-top:.7rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:600;
+  padding:.38rem .7rem;border-radius:8px;border:1px solid var(--line);color:var(--ink-soft);
+  transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);background:#f0f6ff}
+.act-btn.liked{background:#fee2e2;border-color:#fecaca;color:#dc2626}
+.act-btn.saved{background:#dcfce7;border-color:#bbf7d0;color:#16a34a}
+
+/* ============ About split ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.8rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.split h2{font-size:1.85rem;font-weight:800;margin-bottom:1rem}
+.split p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.95rem}
+.check-list{margin:1.2rem 0;display:grid;gap:.65rem}
+.check-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.15rem;
+}
+
+/* ============ Reviews ============ */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.review-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;display:flex;flex-direction:column;gap:.8rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.review-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.review-head{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand),#60a5fa);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:1rem;
+}
+.review-head .who{font-size:.92rem;font-weight:700}
+.review-head .when{font-size:.76rem;color:var(--muted)}
+.stars{color:var(--accent);font-size:.85rem;letter-spacing:2px}
+.review-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.3rem;font-size:.98rem;font-weight:700;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f8fbff}
+.faq-q .plus{font-size:1.25rem;color:var(--brand);transition:transform .3s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ============ CTA ============ */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:3rem 2rem;text-align:center;
+  box-shadow:0 20px 50px rgba(37,99,235,.28);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.5),transparent 70%);
+  top:-120px;right:-80px;
+}
+.cta-band h2{font-size:1.8rem;font-weight:800;margin-bottom:.7rem;position:relative}
+.cta-band p{color:#dbeafe;margin-bottom:1.6rem;position:relative}
+.cta-band .btn-primary{background:#f59e0b;color:#1f2937;position:relative}
+.cta-band .btn-primary:hover{background:#fbbf24}
+
+/* ============ Footer ============ */
+footer.site-footer{background:#0f172a;color:#cbd5e1;padding:3rem 0 1.5rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+.foot-brand .logo{color:#fff;font-size:1.3rem;margin-bottom:.8rem}
+.foot-brand p{font-size:.86rem;color:#94a3b8;max-width:22rem}
+.foot-col h4{font-size:.92rem;color:#fff;margin-bottom:.9rem;font-weight:700;letter-spacing:.5px}
+.foot-col li{margin-bottom:.5rem}
+.foot-col a{font-size:.85rem;color:#94a3b8;transition:color .2s}
+.foot-col a:hover{color:#fbbf24}
+.foot-bottom{
+  border-top:1px solid #1e293b;padding-top:1.3rem;text-align:center;
+  font-size:.8rem;color:#64748b;
+}
+.foot-bottom span{color:#94a3b8}
+
+/* ============ Back to top ============ */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.2rem;
+  box-shadow:0 10px 24px rgba(37,99,235,.4);opacity:0;visibility:hidden;
+  transform:translateY(14px);transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+
+/* ============ Toast ============ */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translateX(-50%) translateY(20px);
+  background:#0f172a;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 12px 30px rgba(2,6,23,.35);
+  opacity:0;visibility:hidden;transition:.3s;z-index:200;white-space:nowrap;
+}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero h1{font-size:2.1rem}
+  .hero-visual{max-width:440px;margin:0 auto}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-media{grid-template-columns:repeat(3,1fr)}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hamburger{display:flex}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    box-shadow:0 16px 30px rgba(15,23,42,.08);
+  }
+  nav.main-nav.open{max-height:360px}
+  nav.main-nav a{padding:.9rem 1.4rem;border-radius:0;border-top:1px solid var(--line)}
+  .nav-actions .btn-ghost{display:none}
+  .hero h1{font-size:1.75rem}
+  .hero-stats{gap:1.6rem}
+  .hero-stats strong{font-size:1.4rem}
+  .grid-3,.grid-media,.review-grid{grid-template-columns:1fr 1fr}
+  .section-head h2,.split h2{font-size:1.5rem}
+  section{padding:2.8rem 0}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
+}
+@media (max-width:520px){
+  .grid-3,.grid-media,.review-grid{grid-template-columns:1fr}
+  .hero-inner{padding:2.8rem 1.2rem 3rem}
+  .hero h1{font-size:1.55rem}
+  .poster-stack{grid-template-columns:1fr 1fr;gap:.7rem}
+  .hero-stats{padding-bottom:2.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:2.2rem 1.3rem}
+  .cta-band h2{font-size:1.4rem}
+  #toast{font-size:.78rem;padding:.6rem 1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="keke影视首页">
+      <span class="dot" aria-hidden="true"></span>keke影视<small>Keke Movie</small>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#features">平台特色</a>
+      <a href="#library">影视片库</a>
+      <a href="#story">品牌故事</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#library" class="btn btn-ghost">浏览片库</a>
+      <a href="#cta" class="btn btn-primary">立即体验</a>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">keke影视，把每一部好片<em>送到你眼前</em></h1>
+        <p class="lead">keke影视官方网站专注高清在线影视观看，聚合热门电影、口碑电视剧、纪录大片与原创短片。稳定播放、细腻画质、贴心片单，让每一次打开都值得期待。</p>
+        <div class="hero-tags">
+          <span>高清在线观看</span>
+          <span>热门电影</span>
+          <span>电视剧全集</span>
+          <span>纪录片精选</span>
+          <span>多端同步</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#library" class="btn btn-primary">进入影视片库</a>
+          <a href="#about" class="btn btn-ghost">了解 keke影视</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="poster-stack">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="keke影视影院大银幕观影场景" loading="eager">
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="keke影视高清电影播放画面" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div><strong>12,000+</strong>部高清影视资源</div>
+      <div><strong>860万</strong>位注册用户</div>
+      <div><strong>99.6%</strong>播放稳定率</div>
+      <div><strong>24/7</strong>全天候客服响应</div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="eyebrow" style="display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand);background:var(--brand-light);padding:.25rem .9rem;border-radius:999px;margin-bottom:.8rem">关于 keke影视</span>
+          <h2 id="aboutTitle">以内容为核，做长期主义的影视平台</h2>
+          <p>keke影视官方网站自成立以来，始终围绕「让好内容被更多人看见」这一朴素目标打磨产品。我们与多家版权方保持稳定合作，覆盖院线电影、热门剧集、人文纪录片和奇幻动画等多元类型。</p>
+          <p>在 keke影视，选片不再靠碰运气。编辑团队依据口碑、评分与观看数据持续更新片单，把冷门佳作与年度热门一并整理，降低用户的挑选成本，也让每一次打开都有明确方向。</p>
+          <ul class="check-list">
+            <li>高清画质与自适应码率，弱网环境也能流畅观看</li>
+            <li>多端同步播放进度，手机、平板、电视自由切换</li>
+            <li>编辑精选片单，按月推送值得一看的影视内容</li>
+            <li>清晰的分类与筛选，快速定位想看的方向</li>
+          </ul>
+          <a href="#library" class="btn btn-primary">查看精选片库</a>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="keke影视内容团队挑选影视片单的工作场景" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="alt-bg" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="featuresTitle">keke影视为观看体验做的六件事</h2>
+        <p>从播放内核到内容运营，我们把每一个影响观影感受的细节都拆开来做。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🎬</div>
+          <h3>高清播放内核</h3>
+          <p>自研播放组件支持多码率无缝切换，拖动进度条不卡顿，高清电影与电视剧画面细节完整呈现。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📚</div>
+          <h3>编辑精选片单</h3>
+          <p>每周由内容编辑整理主题片单，从悬疑推理到人文纪录，帮你从海量影视资源中快速找到方向。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📱</div>
+          <h3>多端同步追剧</h3>
+          <p>登录同一账号，手机、平板与电视大屏的观看记录实时同步，通勤路上看一半，回家接着看。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🧭</div>
+          <h3>智能分类导航</h3>
+          <p>按类型、地区、年份与热度多维筛选，keke影视片库结构清晰，找片不必反复翻页。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">💬</div>
+          <h3>真实用户讨论</h3>
+          <p>每部作品都配有讨论区，观众可以聊聊剧情走向与镜头语言，让观影不止于看完。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🛡️</div>
+          <h3>安心观看环境</h3>
+          <p>内容审核与版权管理双线并行，界面清爽无干扰，专注内容本身的观看体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter + interactions -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影视片库</span>
+        <h2 id="libraryTitle">本周 keke影视 精选推荐</h2>
+        <p>点击标签快速筛选类型，使用卡片下方的按钮可以点赞与收藏，喜欢就先记下来。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="影视类型筛选">
+        <button class="active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button data-filter="movie" role="tab" aria-selected="false">电影</button>
+        <button data-filter="series" role="tab" aria-selected="false">电视剧</button>
+        <button data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+        <button data-filter="anime" role="tab" aria-selected="false">动画</button>
+      </div>
+
+      <div class="grid-media" id="mediaGrid">
+        <article class="media-card" data-type="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="keke影视电影片单《长夜微光》主视觉" loading="lazy">
+            <span class="badge hot">热门</span>
+          </div>
+          <div class="media-body">
+            <h3>长夜微光</h3>
+            <p>一部关于城市夜归人的现实主义电影，用细腻光影讲述普通人的坚持与温度。</p>
+            <div class="media-meta"><span>电影 · 剧情</span><span>2026</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="1284"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">1284</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="series">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=600&q=70" alt="keke影视电视剧《风起之城》剧照" loading="lazy">
+            <span class="badge">更新中</span>
+          </div>
+          <div class="media-body">
+            <h3>风起之城</h3>
+            <p>群像叙事下的都市成长剧，多条人物线交织，呈现一代人的选择与和解。</p>
+            <div class="media-meta"><span>电视剧 · 都市</span><span>2026</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="936"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">936</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=70" alt="keke影视纪录片《山水之间》自然景观画面" loading="lazy">
+            <span class="badge">口碑佳作</span>
+          </div>
+          <div class="media-body">
+            <h3>山水之间</h3>
+            <p>摄影团队历时两年记录四季流转，用克制镜头语言呈现自然与人的相处之道。</p>
+            <div class="media-meta"><span>纪录片 · 人文</span><span>2025</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="2107"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">2107</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="anime">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="keke影视动画《星轨旅人》风格插画" loading="lazy">
+            <span class="badge hot">口碑</span>
+          </div>
+          <div class="media-body">
+            <h3>星轨旅人</h3>
+            <p>带有东方幻想气质的动画作品，以一段星际旅程讲述少年与故乡的告别和重逢。</p>
+            <div class="media-meta"><span>动画 · 奇幻</span><span>2026</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="1673"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">1673</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=600&q=70" alt="keke影视悬疑电影《雾里回声》悬疑氛围画面" loading="lazy">
+            <span class="badge">新上线</span>
+          </div>
+          <div class="media-body">
+            <h3>雾里回声</h3>
+            <p>一桩旧案牵出小城往事，剧本结构扎实，推理线与情感线并进，适合一口气看完。</p>
+            <div class="media-meta"><span>电影 · 悬疑</span><span>2026</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="842"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">842</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="series">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1496337589254-7e19d01cec44?auto=format&fit=crop&w=600&q=70" alt="keke影视电视剧《日常温度》生活场景剧照" loading="lazy">
+            <span class="badge">温暖</span>
+          </div>
+          <div class="media-body">
+            <h3>日常温度</h3>
+            <p>以一家街角小店为圆心，讲述邻里之间微小而真实的善意，节奏舒缓耐看。</p>
+            <div class="media-meta"><span>电视剧 · 生活</span><span>2025</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="1198"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">1198</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70" alt="keke影视纪录片《手艺人间》拍摄现场" loading="lazy">
+            <span class="badge">深度</span>
+          </div>
+          <div class="media-body">
+            <h3>手艺人间</h3>
+            <p>走近传统手艺人，记录一件器物从材料到成形的全过程，慢工细活自有力量。</p>
+            <div class="media-meta"><span>纪录片 · 文化</span><span>2025</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="644"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">644</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="anime">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=600&q=70" alt="keke影视动画《釉色天空》唯美画风" loading="lazy">
+            <span class="badge">治愈</span>
+          </div>
+          <div class="media-body">
+            <h3>釉色天空</h3>
+            <p>色彩明快的治愈系动画，用夏日小镇的日常，讲述梦想与告别之间的轻盈故事。</p>
+            <div class="media-meta"><span>动画 · 治愈</span><span>2026</span></div>
+            <div class="actions">
+              <button class="act-btn like-btn" data-count="907"><span aria-hidden="true">👍</span> 点赞 <b class="like-num">907</b></button>
+              <button class="act-btn save-btn"><span aria-hidden="true">☆</span> <span class="save-label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">一路走来的 keke影视</h2>
+        <p>从几个人维护的小站，到如今被数千万用户使用的影视平台，我们记录下几个关键节点。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature-card">
+          <h3>2021 · 起点</h3>
+          <p>keke影视以影视爱好者社区起步，最初只是几位编辑整理片单与影评，凭口碑积累第一批用户。</p>
+        </article>
+        <article class="feature-card">
+          <h3>2023 · 成长</h3>
+          <p>完成播放内核升级，支持高清在线观看与多端记录同步，keke影视的片库结构逐步成型。</p>
+        </article>
+        <article class="feature-card">
+          <h3>2025 · 完善</h3>
+          <p>加入编辑精选、主题片单与讨论区功能，影视内容与观众之间的距离被进一步拉近。</p>
+        </article>
+        <article class="feature-card">
+          <h3>内容理念</h3>
+          <p>我们相信影视作品的价值在于被认真观看。keke影视为每部作品配以完整介绍，避免点开即弃。</p>
+        </article>
+        <article class="feature-card">
+          <h3>技术投入</h3>
+          <p>持续优化分发与缓存机制，减少等待时间，让高清电影与电视剧在网络波动时也能稳定播放。</p>
+        </article>
+        <article class="feature-card">
+          <h3>2026 · 当下</h3>
+          <p>keke影视持续更新片库，完善推荐逻辑，努力让每位用户都能更快找到合口味的那一部。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">用户口碑</span>
+        <h2 id="reviewsTitle">他们在 keke影视看些什么</h2>
+        <p>来自不同城市、不同观看习惯的用户，聊了聊他们使用 keke影视的真实感受。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><div class="who">林先生</div><div class="when">杭州 · 影迷</div></div>
+          </div>
+          <div class="stars" aria-label="评分五星">★★★★★</div>
+          <p>「keke影视的片单整理得很用心，冷门片也能找到。播放几乎不卡，晚上窝在沙发上一口气看完一部很舒服。」</p>
+        </article>
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><div class="who">周女士</div><div class="when">成都 · 追剧常客</div></div>
+          </div>
+          <div class="stars" aria-label="评分五星">★★★★★</div>
+          <p>「多端同步真的省事，通勤路上用手机看一半，回家打开电视接着播，keke影视的追剧体验很顺畅。」</p>
+        </article>
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><div class="who">陈同学</div><div class="when">武汉 · 学生</div></div>
+          </div>
+          <div class="stars" aria-label="评分四星半">★★★★☆</div>
+          <p>「纪录片板块是我最喜欢的部分，选题不俗气，画面也干净。希望 keke影视之后能加更多人文类内容。」</p>
+        </article>
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div><div class="who">吴先生</div><div class="when">深圳 · 上班族</div></div>
+          </div>
+          <div class="stars" aria-label="评分五星">★★★★★</div>
+          <p>「界面没有花里胡哨的干扰，分类清楚，找片很快。keke影视比较像我会长期用的那种平台。」</p>
+        </article>
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">赵</div>
+            <div><div class="who">赵女士</div><div class="when">西安 · 家庭用户</div></div>
+          </div>
+          <div class="stars" aria-label="评分五星">★★★★★</div>
+          <p>「周末一家人一起看纪录片，画质清晰，老人小孩都看得清。keke影视的片库类型覆盖比较全。」</p>
+        </article>
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">郑</div>
+            <div><div class="who">郑先生</div><div class="when">南京 · 动画爱好者</div></div>
+          </div>
+          <div class="stars" aria-label="评分四星半">★★★★☆</div>
+          <p>「动画区更新挺勤，风格多样。keke影视的介绍文字写得比较认真，看之前能先了解大致风格。」</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 keke影视 的常见疑问</h2>
+        <p>点击问题即可展开查看回答，如果仍有疑问，欢迎通过页脚联系方式与我们沟通。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">keke影视的内容类型有哪些？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>keke影视片库覆盖电影、电视剧、纪录片与动画四大类，并按剧情、悬疑、都市、人文、治愈等多种标签细分，方便你按兴趣快速筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时画面卡顿怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器支持自适应码率，网络波动时会自动切换清晰度。若持续卡顿，可尝试切换播放线路或检查本地网络环境，多数情况可以明显改善。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">换设备后观看记录还在吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录同一账号后，观看进度会在手机、平板与电视之间自动同步，你可以在任意设备上从上次停下的位置继续观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新片多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>keke影视为每周固定更新节奏，结合热度与口碑调整推荐权重，同时每月推出主题片单，帮助用户发现更多值得一看的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏想看的影视作品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在片库卡片下方点击「收藏」按钮即可加入个人片单，收藏状态会实时保存，之后可在个人中心的收藏列表里快速找到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">keke影视支持哪些终端？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前支持网页端、移动端与电视大屏端，同一账号可在多个终端登录使用，播放进度与收藏内容保持同步。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">现在打开 keke影视，挑一部今晚要看</h2>
+        <p>高清画质、流畅播放、精选片单，keke影视陪你度过每一个想放松的夜晚。</p>
+        <a href="#library" class="btn btn-primary">前往片库挑选</a>
+        <button class="btn btn-ghost" id="shareBtn" style="margin-left:.6rem;background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)">分享本站</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>keke影视</div>
+        <p>keke影视官方网站，专注高清在线影视观看，聚合热门电影、口碑电视剧、纪录大片与原创动画，为观众提供稳定流畅的观影体验。</p>
+      </div>
+      <div class="foot-col">
+        <h4>影视分类</h4>
+        <ul>
+          <li><a href="#library">热门电影</a></li>
+          <li><a href="#library">电视剧全集</a></li>
+          <li><a href="#library">纪录片精选</a></li>
+          <li><a href="#library">动画专区</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">联系我们</a></li>
+          <li><a href="#library">观看指引</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p><span>keke影视</span> · 让好内容被更多人看见 &nbsp;|&nbsp; © 2026 keke影视官方网站 版权所有</p>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "keke影视",
+  "url": "https://www.kekeyingshi.example.com",
+  "description": "keke影视官方网站，专注高清影视在线观看，提供热门电影、电视剧、纪录片与动画的精选片单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "keke影视",
+    "description": "keke影视是专注高清在线影视观看的平台，聚合多类型影视内容。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kekeyingshi.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // ---- Toast ----
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // ---- Mobile nav ----
+  var hamburger = document.getElementById('hamburger');
+  var mainNav = document.getElementById('mainNav');
+  hamburger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    hamburger.classList.toggle('active', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      hamburger.classList.remove('active');
+      hamburger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // ---- Library filter ----
+  var filterBar = document.getElementById('filterBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#mediaGrid .media-card'));
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-filter]');
+    if(!btn) return;
+    var f = btn.getAttribute('data-filter');
+    filterBar.querySelectorAll('button').forEach(function(b){
+      var on = b === btn;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    var visible = 0;
+    cards.forEach(function(card){
+      var show = (f === 'all') || (card.getAttribute('data-type') === f);
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    showToast(f === 'all' ? '已显示全部影视内容' : '已筛选「' + btn.textContent.trim() + '」，共 ' + visible + ' 部');
+  });
+
+  // ---- Like buttons ----
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl = btn.querySelector('.like-num');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      var n = parseInt(numEl.textContent, 10);
+      if(!liked){
+        numEl.textContent = n + 1;
+        btn.classList.add('liked');
+        liked = true;
+        showToast('已点赞，感谢你的支持');
+      }else{
+        numEl.textContent = n - 1;
+        btn.classList.remove('liked');
+        liked = false;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  // ---- Save buttons ----
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var label = btn.querySelector('.save-label');
+    var icon = btn.querySelector('span[aria-hidden]');
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      label.textContent = saved ? '已收藏' : '收藏';
+      icon.textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏片单' : '已从收藏中移除');
+    });
+  });
+
+  // ---- FAQ ----
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item.open').forEach(function(o){
+        if(o !== item){
+          o.classList.remove('open');
+          o.querySelector('.faq-a').style.maxHeight = null;
+          o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // ---- Share ----
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('请复制浏览器地址栏链接进行分享');
+      });
+    }else{
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  // ---- Back to top ----
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+              </html>
